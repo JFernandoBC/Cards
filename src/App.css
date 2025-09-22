@@ -1,0 +1,6 @@
+.App {
+ background: rgb(29, 150, 87);
+ height: 100vh;
+background: #ae32c9;
+background: linear-gradient(90deg,rgba(174, 50, 201, 1) 2%, rgba(65, 65, 176, 1) 41%, rgba(0, 212, 255, 1) 100%);
+}
